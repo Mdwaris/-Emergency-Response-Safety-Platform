@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency-Response-Safety-Platform</title>
+    <link rel="stylrsheet" href="css/style.css">
+
+</head>
+<body>
+    <header>
+        <nav class = "navbar">
+
+            <div class="logo">
+                SafeGuard
+                </div>
+
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#report">Report Emergency</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="login-btn"></button>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <h1>Your Safety, our priority.</h1>
+
+                <p>
+                    SafeGuard is an intelligent emergency safety Emergency-Response-Safety-Platform
+                    designed to help people quickly report emergencies,
+                    share their location and request assistance
+                </p>
+                <a href="#report" class="emergency-btn">
+                    Report Emergency
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <h2>Emergency Assistances</h2>
+
+                <p>
+                    Your Safety matters. Stay alert and stay protected
+                </p>
+                <button class="sos-btn" type="button">
+                    SOS
+                </button>
+                <p>Emergency SOS interface(demo Only)</p>
+            </div>    
+        </section>
+        <!--Features Section-->
+        <section class="features" id="features">
+            <h2>Our Safety Features</h2>
+            <p class="section-description">
+                Providing intelligent solution for emergency sistuation.
+            </p>
+            <div class="feature-container">
+                <div class="feature-card">
+                    <h3>Emergency SOS</h3>
+                    <p>
+                        Quickly access emergency assistance through 
+                        the SOS interface
+                    </p>
+             </div>
+             <div class="feature-card">
+                <h3>Live Location</h3>
+                <p>
+                    Share your location with authorized emergency
+                    responder.
+                </p>
+             </div>
+             <div class="feature-card">
+                <h3>Incident Reporting</h3>
+                <p>
+                    Report accidents and other emergency sistuation
+                </p>
+             </div>
+
+
+             <div class="feature-card">
+                <h3>Safety Monitoring</h3>
+                <p>
+                    Track the status of your submitted emergency reports.
+                </p>
+             </div>
+            </div> 
+        </section>
+        <!-- Emergency Report Section-->
+         <section class="report-section" id="report">
+            <h2>
+                Report an Emergency
+            </h2>
+            <p>
+                Please provide the details of the incident below.
+            </p>
+            <form>
+                <label for="fullname">Full Name</label>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    palceholder="Enter your full name"
+                    required
+                >
+                <label for="phone">Phone Number</label>
+
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Enter your phonr number"
+                    required
+                >
+                <label for="emergency-type">Emergency Type</label>
+
+
+                <select id="emergency-type" name="emergency_type" required>
+
+
+
+                    <option value="">Select Emergency Type</option>
+                    <option value="medical">Medical Emergencytion></option>
+                    <option value="accident">Road Accident</option>
+                    <option value="fire">Fire Emergency</option>
+                    <option value="personal">Personal Emergency</option>
+                    <option value="other">other</option>
+
+
+                </select>
+                <label for="location">Incident Location</label>
+                <input
+                type="text"
+                id="location"
+                name="location"
+                placeholder="Enter Incident Location"
+                required
+                >
+
+                <label for="description"> Incident Description</label>
+                <textarea
+                id="description"
+                name="description"
+                placeholder="Description what happened..."
+                rows="5"
+                required
+                ></textarea>
+
+                <button type="submit" class="submit-btn">
+                    Submit Emergency Report
+                </button>
+                <p class="from-note">
+                    Demo form: submission and emergency response 
+                    will be enable after 
+                    backend integration
+                </p>
+
+            </form>
+         </section>
+         <!--About section-->
+         <section class="about" id="about">
+            <h2>About SafeGuard</h2>
+            <p>
+                SafeGuard is an intelligent emergency response and
+                safety platform. Its goal is to connect people with emergency
+                assistance through quick reporting, location sharing and incident monitoring
+            </p>
+         </section>
+    </main>
+    <!--Connect Section-->
+    <footer id="contact">
+        <h2>SafeGuard</h2>
+        <p>Your Safety, Our Priority.</p>
+        <p>contact: suppert@safeguard.example</p>
+        <p>
+            &copy; 2026 SafeGuard. All Right Rserved.
+        </p>
+    </footer>
+</body>
+</html>
